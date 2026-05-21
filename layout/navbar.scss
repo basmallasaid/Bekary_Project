@@ -1,0 +1,90 @@
+@mixin flexBox($dir, $justify, $align, $gap: 0px) {
+  display: flex;
+  gap: $gap;
+  flex-direction: $dir;
+  justify-content: $justify;
+  align-items: $align;
+}
+@mixin linknav() {
+  li {
+    color: white;
+    list-style: none;
+    a {
+      text-decoration: none;
+      color: white;
+    }
+  }
+}
+* {
+  margin: 0px;
+  padding: 0px;
+}
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px 16px;
+  font-size: 15px;
+  font-weight: 500;
+  text-transform: uppercase;
+  @include flexBox(row, space-between, center);
+  @include linknav();
+  .links {
+    @include flexBox(row, flex-start, center, 50px);
+  }
+  .logo {
+    position: absolute ;
+    left: 40%;
+    img{
+      width:180px;
+    }
+    // @include flexBox(row, center, center);
+  }
+  .icons {
+    @include flexBox(row, flex-end, center, 30px);
+    li {
+      list-style: none;
+      i {
+    color: white;
+    font-size: 20px;
+    }
+    }  
+  }
+}
+.menu-btn {
+  display: none;
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+}
+@media (max-width:650px){
+ .logo {
+    display: none;
+  }
+}
+@media (max-width: 1000px) {
+  .menu-btn {
+    display: block;
+  }
+  .links {
+    position: absolute;
+    top: 100%;
+    left:0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    @include flexBox(column, center, center, 20px);
+    max-height:0;
+    overflow: hidden;
+    transition: 0.3s ease;
+
+  }
+  .links.active {
+    max-height:300px;
+  }
+  .logo {
+    position: static;
+  }
+}

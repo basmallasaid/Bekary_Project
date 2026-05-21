@@ -1,0 +1,20 @@
+@mixin layout($n-cols, $break-point, $range) {
+  @media (min-width: $range) {
+    @for $i from 1 through $n-cols {
+      @if ($break-point== "") {
+        .col-#{$i} {
+          width: ($i/$n-cols) * 100%;
+        }
+      } @else {
+          .col-#{$break-point}-#{$i} {
+            width: ($i/$n-cols) * 100%;
+        }
+      }
+    }
+  }
+}
+@include layout(12, "", 0px);
+@include layout(12, "sm", 576px);
+@include layout(12, "md", 768px);
+@include layout(12, "lg", 992px);
+@include layout(12, "xlg", 1200px);

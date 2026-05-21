@@ -1,0 +1,100 @@
+ [
+  {
+    "id": "1",
+    "title": "Triple Chocolate Fudge Party Cupcake",
+    "imgUrl": "/img/product1.webp",
+    "price": 22,
+    "type": "best",
+    "des":"The first fan favorite specialty to make the everyday lineup! Our made from scratch humming bird cupcake! Filled with pineapple chunks and topped with cinnamon vanilla buttercream icing and sprinkled with crushed pecans! These cupcakes are made with spices, pineapple, pecans, and bananas! If you're not familiar with humming bird..",
+    "imgUrl2": "/img/cake2.webp",
+    "imgUrl3": "/img/cake3.webp"
+  },
+  {
+    "id": "2",
+    "title": "Cookies & Cream Cheesecake",
+    "imgUrl": "/img/product2.webp",
+    "price": 33,
+    "type": "best",
+    "des":"The first fan favorite specialty to make the everyday lineup! Our made from scratch humming bird cupcake! Filled with pineapple chunks and topped with cinnamon vanilla buttercream icing and sprinkled with crushed pecans! These cupcakes are made with spices, pineapple, pecans, and bananas! If you're not familiar with humming bird..",
+    "imgUrl2": "/img/cake2.webp",
+    "imgUrl3": "/img/cake3.webp"
+  },
+  {
+    "id": "3",
+    "title": "Nut Buster Cake",
+    "imgUrl": "/img/product3.webp",
+    "price": 40,
+    "type": "best",
+    "des":"The first fan favorite specialty to make the everyday lineup! Our made from scratch humming bird cupcake! Filled with pineapple chunks and topped with cinnamon vanilla buttercream icing and sprinkled with crushed pecans! These cupcakes are made with spices, pineapple, pecans, and bananas! If you're not familiar with humming bird..",
+    "imgUrl2": "/img/cake2.webp",
+    "imgUrl3": "/img/cake3.webp"
+  },
+  {
+    "id": "4",
+    "title": "Chocolate Truffle Birthday Cake",
+    "imgUrl": "/img/product4.webp",
+    "price": 17,
+    "type": "best",
+    "des":"The first fan favorite specialty to make the everyday lineup! Our made from scratch humming bird cupcake! Filled with pineapple chunks and topped with cinnamon vanilla buttercream icing and sprinkled with crushed pecans! These cupcakes are made with spices, pineapple, pecans, and bananas! If you're not familiar with humming bird..",
+    "imgUrl2": "/img/cake2.webp",
+    "imgUrl3": "/img/cake3.webp"
+  },
+  {
+    "id": "5",
+    "title": "Variety Conchas",
+    "imgUrl": "/img/product5.webp",
+    "price": 35,
+    "type": "best",
+    "des":"The first fan favorite specialty to make the everyday lineup! Our made from scratch humming bird cupcake! Filled with pineapple chunks and topped with cinnamon vanilla buttercream icing and sprinkled with crushed pecans! These cupcakes are made with spices, pineapple, pecans, and bananas! If you're not familiar with humming bird..",
+    "imgUrl2": "/img/cake2.webp",
+    "imgUrl3": "/img/cake3.webp"
+  },
+  {
+    "id": "6",
+    "title": "Sensational Carrot Cake",
+    "imgUrl": "/img/product6.webp",
+    "price": 30,
+    "type": "best",
+    "des":"The first fan favorite specialty to make the everyday lineup! Our made from scratch humming bird cupcake! Filled with pineapple chunks and topped with cinnamon vanilla buttercream icing and sprinkled with crushed pecans! These cupcakes are made with spices, pineapple, pecans, and bananas! If you're not familiar with humming bird..",
+    "imgUrl2": "/img/cake2.webp",
+    "imgUrl3": "/img/cake3.webp"
+  },
+  {
+    "id": "7",
+    "title": "Mocha Tres Leches Cake Slice",
+    "imgUrl": "/img/product7.webp",
+    "price": 20,
+    "type": "best",
+    "des":"The first fan favorite specialty to make the everyday lineup! Our made from scratch humming bird cupcake! Filled with pineapple chunks and topped with cinnamon vanilla buttercream icing and sprinkled with crushed pecans! These cupcakes are made with spices, pineapple, pecans, and bananas! If you're not familiar with humming bird..",
+    "imgUrl2": "/img/cake2.webp",
+    "imgUrl3": "/img/cake3.webp"
+  },
+  {
+    "id": "8",
+    "title": "Half Bar Triple Chocolate Tiger",
+    "imgUrl": "/img/product8.webp",
+    "price": 15,
+    "des":"The first fan favorite specialty to make the everyday lineup! Our made from scratch humming bird cupcake! Filled with pineapple chunks and topped with cinnamon vanilla buttercream icing and sprinkled with crushed pecans! These cupcakes are made with spices, pineapple, pecans, and bananas! If you're not familiar with humming bird..",
+    "imgUrl2": "/img/cake2.webp",
+    "imgUrl3": "/img/cake3.webp"
+  },
+  {
+    "id": "9",
+    "title": "German Chocolate Cake Slice",
+    "imgUrl": "/img/product9.webp",
+    "price": 20  , 
+
+    "des":"The first fan favorite specialty to make the everyday lineup! Our made from scratch humming bird cupcake! Filled with pineapple chunks and topped with cinnamon vanilla buttercream icing and sprinkled with crushed pecans! These cupcakes are made with spices, pineapple, pecans, and bananas! If you're not familiar with humming bird..",
+    "imgUrl2": "/img/cake2.webp",
+    "imgUrl3": "/img/cake3.webp"
+  },
+  {
+    "id": "10",
+    "title": "Classic French Macarons",
+    "imgUrl": "/img/product10.webp",
+    "price": 15,
+    "des":"The first fan favorite specialty to make the everyday lineup! Our made from scratch humming bird cupcake! Filled with pineapple chunks and topped with cinnamon vanilla buttercream icing and sprinkled with crushed pecans! These cupcakes are made with spices, pineapple, pecans, and bananas! If you're not familiar with humming bird..",
+    "imgUrl2": "/img/cake2.webp",
+    "imgUrl3": "/img/cake3.webp"
+  }
+]
